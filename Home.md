@@ -52,5 +52,9 @@ This is a typical real-time clock circuit (wall clock time), using the DS1307 IC
 ## System Diagram 
 Below is the diagram of the system, showing the Arduino UNO board and its pin connectivity to the breadboard. On the breadboard, the various circuits are laid out, including the LCD display. The two control lines connecting to the control lines of the ballast are shown too: the LM358N output pin connects to the positive pin of the ballast 0-10V control line; connect a GND pin on the breadboard to the GND pin of the ballast 0-10V control line.
 
+![](https://github.com/earthlink/birdyLight/blob/master/Birdy.png)
 
+The same diagram with additional annotation showing the grouping of discrete elements to implementing circuits is shown below.
+
+![](https://github.com/earthlink/birdyLight/blob/master/Birdy_Annotated.png)
 
