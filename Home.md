@@ -16,7 +16,7 @@ The ballast 0-10V line is driven by an MCU (Arduino/Atmel based). The MCU effect
 There are three types of circuits (using discrete elements/ICs on a breadboard) that are needed:
 
 1. Digital to Analog Converter or -more precisely- duty cycle controlled analog voltage output (0-5V)
-2. Amplification of the 0-5V variable signal to 0-10V to drive the ballast control signal.
+2. Amplification of the 0-5V variable signal to 0-10V to drive the ballast control signal
 3. Real-time clock
 
 ### Circuit-1: Pulse-width controlled DAC
@@ -27,6 +27,30 @@ The analog voltage output of the DAC ranges from 0V to 5V. To drive the 0-10V co
 
 ### Circuit-3: Real-time Clock
 This is a typical real-time clock circuit (wall clock time), using the DS1307 IC. There are two reasons to use it: a) avoiding reprogramming every time there is a power failure and b) avoid time drift inherent in the MCU's internal real-time clock.
+
+## Bill of Materials
+1x Arduino Board (Uno is used here, make sure you have the right pin capability for other Arduino types or forks)
+1x LM358N IC
+1x DS1307 IC
+2x 1KΩ Resistors
+2x 2.2KΩ Resistors
+1x 3.3KΩ Resistors
+1x 2.2μF Electrolytic Capacitor
+1x 0.1uF Ceramic capacitor
+1x 32.768 KHz, 12.5 pF crystal oscillator
+1x 3V lithium coin cell battery (e.g. CR2032)
+1x Coin cell battery holder
+1x 2-pin potentiometer
+1x 16x2 LCD Display (compatible with the Hitachi HD44780 driver)
+1x 12V DC Power Supply
+1x Full-sized Breadboard (Dimensions: 2.2" x 7" x 0.4" | 5.5 cm x 17 cm x 1cm)
+1x Electronic Dimmer Ballast controlled by 0-10V DC control voltage (e.g. OSRAM Quicktronic Intelligent Qti 2x28/54 DIM)
+2x Fluorescent Light Bulbs (Number and Type of bulbs need to be compatible with ballast used)
+2x Long Prototyping Cables (long enough to span the distance between the breadboard and the mounting point of the light bulbs/ballast)
+50x Prototyping breadboard jumper wires
+
+## System Diagram 
+Below is the diagram of the system, showing the Arduino UNO board and its pin connectivity to the breadboard. On the breadboard, the various circuits are laid out, including the LCD display. The two control lines connecting to the control lines of the ballast are shown too: the LM358N output pin connects to the positive pin of the ballast 0-10V control line; connect a GND pin on the breadboard to the GND pin of the ballast 0-10V control line.
 
 
 
