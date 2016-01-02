@@ -49,6 +49,7 @@ This is a typical real-time clock circuit (wall clock time), using the DS1307 IC
 * 2x Fluorescent Light Bulbs (Number and Type of bulbs need to be compatible with ballast used)
 * 2x Long Prototyping Cables (long enough to span the distance between the breadboard and the mounting point of the light bulbs/ballast)
 * 50x Prototyping breadboard jumper wires
+* 1x USB-to-Mini-USB cable to program the Arduino Board
 
 ## System Diagram 
 Below is the diagram of the system, showing the Arduino UNO board and its pin connectivity to the breadboard. On the breadboard, the various circuits are laid out, including the LCD display. The two control lines connecting to the control lines of the ballast are shown too: the LM358N output pin connects to the positive pin of the ballast 0-10V control line; connect a GND pin on the breadboard to the GND pin of the ballast 0-10V control line.
@@ -58,4 +59,7 @@ Below is the diagram of the system, showing the Arduino UNO board and its pin co
 The same diagram with additional annotation showing the grouping of discrete elements to implementing circuits is shown below.
 
 ![](https://github.com/earthlink/birdyLight/blob/master/Birdy_Annotated.png)
+
+## Software
+
 
