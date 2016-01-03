@@ -65,4 +65,12 @@ For the firmware (birdy.ino) to compile, you need to have avr-libc version 1.8.1
 
 You will also need a custom library that streamlines the interfacing with the DS1307 real-time clock. You need to download the [RTCLib](https://github.com/adafruit/RTClib) and add it as a dependency within the build environment you use.
 
+## Building and Running
+Before you build and download the firmware to your MCU, you need to set values to following pre-compiler constants:
+
+1. Coordinates of the location you are looking to follow the sun at. Specifically you need to set the constants _MY_LATITUDE_ and _MY_LONGITUDE_ to the seconds of North Latitude and seconds of East Longitude of your location respectively. For instance, to emulate sunlight in New York City, US, you would set MY_LATITUDE=40.7142 and MY_LONGITUDE=-74.0064.
+
+2. Duration (in seconds) of sunrise resp. sunset. For sunrise, this translates to the time period it will take from the time point the sun starts coming up until it is fully visible. For sunset, it translates to the time period it will take from the time point the start starts fading until it becomes not visible. This duration is specified by assigning a value to the pre-compiler constant _SUNCHANGE_DURATION_SECONDS_
+
+After you successfully build and download the firmware to your MCU, make sure that your deployment is powered by a DC supply of 12V. In case your RTC circuit runs out of battery, a warning sign appears on the LCD.
 
