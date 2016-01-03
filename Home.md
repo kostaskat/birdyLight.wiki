@@ -61,5 +61,8 @@ The same diagram with additional annotation showing the grouping of discrete ele
 ![](https://github.com/earthlink/birdyLight/blob/master/Birdy_Annotated.png)
 
 ## Software
+For the firmware (birdy.ino) to compile, you need to have avr-libc version 1.8.1 or higher. In case you use your own cross-compilation chain, you have to make sure you satisfy this dependency.  In case you use the standard Arduino IDE, at the time of this writing the canned IDE as provided by the Arduino distribution does not come with a version of avr-libc builds v.1.8.1. So, if you are used to using the Arduino IDE, you can download and use custom builds against the 1.8.1 avr-libc, available [here](http://swfltek.com/arduino/build/index.html).
+
+You will also need a custom library that streamlines the interfacing with the DS1307 real-time clock. You need to download the [RTCLib](https://github.com/adafruit/RTClib) and add it as a dependency within the build environment you use.
 
 
